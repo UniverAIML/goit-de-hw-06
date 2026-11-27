@@ -221,3 +221,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Spark
+checkpoints/
+spark-warehouse/
+metastore_db/
+derby.log
